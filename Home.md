@@ -1,1 +1,1 @@
-Welcome to the app wiki!
+Welcome to the **Yattee** wiki!
