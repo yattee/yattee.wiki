@@ -1,3 +1,10 @@
+### Requirements
+System requirements:
+* iOS 14 (or newer)
+* tvOS 15 (or newer)
+* macOS Big Sur (or newer)
+
+### How to install?
 #### macOS
 Download and run latest version from the [Releases](https://github.com/yattee/yattee/releases) page.
 
