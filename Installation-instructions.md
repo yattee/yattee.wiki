@@ -1,5 +1,4 @@
-### Requirements
-System requirements:
+### System requirements:
 * iOS 14 (or newer)
 * tvOS 15 (or newer)
 * macOS Big Sur (or newer)
