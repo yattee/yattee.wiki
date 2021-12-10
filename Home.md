@@ -1,4 +1,4 @@
-Welcome to the **Yattee** wiki!
+**Yattee** tries to deliver the best user experience for browsing and watching videos on Apple devices keeping your privacy as a top priority.
 
 ## Frequently Asked Questions
 
