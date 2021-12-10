@@ -9,3 +9,7 @@ With [Finicky](https://github.com/johnste/finicky) you can configure your system
   browser: "/Applications/Yattee.app"
 }
 ```
+### macOS/iOS
+App supports custom URL scheme, you can use it like this:
+
+<a href="yattee://watch?v=dQw4w9WgXcQ">yattee://watch?v=dQw4w9WgXcQ</a>
