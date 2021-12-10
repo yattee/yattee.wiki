@@ -10,6 +10,6 @@ With [Finicky](https://github.com/johnste/finicky) you can configure your system
 }
 ```
 ### macOS/iOS
-App supports custom URL scheme, you can use it like this:
+App supports custom URL scheme which you can use for integrations:
 
-<a href="yattee://watch?v=dQw4w9WgXcQ">yattee://watch?v=dQw4w9WgXcQ</a>
+`yattee://watch?v=dQw4w9WgXcQ`
