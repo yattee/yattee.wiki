@@ -1,11 +1,10 @@
 **Yattee** tries to deliver the best user experience for browsing and watching videos on Apple devices keeping your privacy as a top priority.
 
-Operating systems running on Apple devices can sometimes feel limited. For example, you can't use web browsers on an Apple TV. This means it is hard to use privacy-friendly alternatives of popular services. That was the initial motivation for building Yattee. Thanks to SwiftUI it was easy to support and deliver great experience on all major Apple platforms.
+Operating systems running on Apple hardware happen to be limited. For example, you can't use web browsers on an Apple TV. This means it is hard to use privacy-friendly alternatives of popular services. That was the initial motivation for building Yattee. Thanks to SwiftUI it was easy to bring great experience to all major Apple platforms.
 
 This project could not exist without an incredible effort of the teams of [Invidious](https://github.com/iv-org/invidious) and [Piped](https://github.com/TeamPiped/Piped). Consider donating or other form of supporting these projects.
 
 ## Frequently Asked Questions
-
 
 1. Can I download this from the App Store/are there plans to release in the App Store?
 
