@@ -7,6 +7,10 @@
 #### macOS
 Download and run latest version from the [Releases](https://github.com/yattee/yattee/releases) page.
 
+[Homebrew](https://brew.sh/) cask is also available:
+
+`brew install yattee`
+
 #### iOS/tvOS: [AltStore](https://altstore.io/) (free)
 You can sideload IPA files downloaded from the [Releases](https://github.com/yattee/yattee/releases) page to your iOS or tvOS device - check [AltStore FAQ](https://altstore.io/faq/) for more information.
 
