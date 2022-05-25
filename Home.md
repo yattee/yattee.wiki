@@ -8,7 +8,7 @@ This project could not exist without an incredible effort of the teams of [Invid
 
 1. Can I download this from the App Store/are there plans to release in the App Store?
 
-  **No**. Apple doesn't let third party streaming clients into the App Store.
+  You can [join TestFlight beta](https://yattee.stream/beta). App is not available in the App Store but it will be considered for the future. 
 
 2. Can I add public Invidious instance?
 
