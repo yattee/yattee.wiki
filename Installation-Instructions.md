@@ -11,7 +11,7 @@ Download and run latest version from the [Releases](https://github.com/yattee/ya
 
 `brew install yattee`
 
-#### iOS/tvOS: TestFlight
+#### iOS/macOS/tvOS: TestFlight
 **[Join TestFlight Beta](https://yattee.stream/beta)**
 
 #### iOS/tvOS: [AltStore](https://altstore.io/)
