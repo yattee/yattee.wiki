@@ -4,15 +4,16 @@
 * macOS Big Sur (or newer)
 
 ### How to install?
+
+#### iOS/macOS/tvOS: TestFlight
+**[Join TestFlight Beta](https://yattee.stream/beta)**
+
 #### macOS
 Download and run latest version from the [Releases](https://github.com/yattee/yattee/releases) page.
 
 [Homebrew](https://brew.sh/) cask is also available:
 
 `brew install yattee`
-
-#### iOS/macOS/tvOS: TestFlight
-**[Join TestFlight Beta](https://yattee.stream/beta)**
 
 #### iOS/tvOS: [AltStore](https://altstore.io/)
 You can sideload IPA files downloaded from the [Releases](https://github.com/yattee/yattee/releases) page to your iOS or tvOS device - check [AltStore FAQ](https://altstore.io/faq/) for more information.
