@@ -6,7 +6,7 @@
 ### How to install?
 
 #### iOS/macOS/tvOS: TestFlight
-Install [TestFlight)(https://apps.apple.com/uk/app/testflight/id899247664) on your device then
+Install [TestFlight](https://apps.apple.com/uk/app/testflight/id899247664) on your device then
 **[join TestFlight beta] (https://yattee.stream/beta)** and install app on your devices. You can receive updated builds automatically.
 
 #### macOS
