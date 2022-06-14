@@ -6,6 +6,8 @@
 ### How to install?
 
 #### All platforms: TestFlight 
+**Beta is full**, free spots are released every day so keep trying to join.
+
 Install [TestFlight](https://apps.apple.com/uk/app/testflight/id899247664) on your device then
 **[join TestFlight beta](https://yattee.stream/beta)** and install app on your devices. You can receive updated builds automatically.
 
