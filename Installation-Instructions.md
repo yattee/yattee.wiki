@@ -11,6 +11,8 @@
 Install [TestFlight](https://apps.apple.com/uk/app/testflight/id899247664) on your device then
 **[join TestFlight beta](https://yattee.stream/beta)** and install app on your devices. You can receive updated builds automatically.
 
+**If you will not ever install a build or you will not update to recent builds for over a month you will be <u>removed</u> from TestFlight group.** This is to make slots available for people actively taking part of beta testing.
+
 #### macOS
 Download and run latest version from the [Releases](https://github.com/yattee/yattee/releases) page.
 
