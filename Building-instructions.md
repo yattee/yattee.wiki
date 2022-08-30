@@ -1,4 +1,4 @@
-You need to build using Xcode 14 beta 6 or newer.
+You need to build using **Xcode 14 beta 6** or newer.
 
 ### v1.4
 Build using branch `v1.4`
