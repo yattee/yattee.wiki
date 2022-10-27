@@ -5,6 +5,9 @@
 
 ### How to install?
 
+#### iOS/tvOS: App Store
+  <a href="https://apps.apple.com/us/app/yattee/id1595136629?itsct=apps_box_badge&amp;itscg=30200" style="display: inline-block; overflow: hidden; border-radius: 13px; width: 250px; height: 83px;"><img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83&amp;releaseDate=1666742400&h=eda3695f90de92150bc4ec7505362a1a" alt="Download on the App Store" style="border-radius: 13px; width: 250px; height: 83px;"></a>
+
 #### All platforms: TestFlight 
 Install [TestFlight](https://apps.apple.com/uk/app/testflight/id899247664) on your device then
 **[join TestFlight beta](https://yattee.stream/beta)** and install app on your devices. You can receive updated builds automatically.
