@@ -1,5 +1,5 @@
 
-You can support development of this app with
+You can support development of this app with [GitHub Sponsors](https://github.com/sponsors/yattee), 
 [Patreon](https://www.patreon.com/arekf) or cryptocurrencies:
 
 **Monero (XMR)**
