@@ -17,5 +17,6 @@ App supports custom URL scheme which you can use for integrations:
 ### Shortcuts 
 You can use Shortcuts to open video links in Yattee using Share Sheet:
 
-[Download Shortcut](https://www.icloud.com/shortcuts/ee2d8fc87f5f4d78804b582cd778d851) (credits: [sirnacnud](https://github.com/sirnacnud))
+[Download Shortcut 1](https://www.icloud.com/shortcuts/ee2d8fc87f5f4d78804b582cd778d851) (credits: [sirnacnud](https://github.com/sirnacnud))
 
+[Download Shortcut 2](https://www.icloud.com/shortcuts/dfa0ce2c7508497e9bd1b9569ec73f66) (credits: [gitg33k](https://github.com/gitg33k))
